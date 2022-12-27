@@ -16,6 +16,14 @@
   - Form Elements
   - Element Groups
 
+## Technologies Used
+This project was made using:
+- Next.js v13 ([Docs](https://nextjs.org/docs))
+- React.js v18 ([Docs](https://reactjs.org/docs/getting-started.html))
+- Tailwind v3 ([Docs](https://tailwindcss.com/docs/))
+- Tailwind Scrollbar ([Repo](https://github.com/adoxography/tailwind-scrollbar))
+- UI Components inspired by Flowbite v3 ([Docs](https://flowbite.com/docs/))
+
 ## More Information
 To learn more about Next.js, take a look at the following resources:
 
