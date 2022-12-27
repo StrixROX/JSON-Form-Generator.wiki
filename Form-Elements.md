@@ -20,3 +20,35 @@ Schema:
   }
 }
 ```
+
+### `uiType = "Radio"`
+Defines a radio input element displayed in the form of tabs.
+
+Schema:
+```
+// TBA
+```
+
+### `uiType = "Select"`
+Defines a select element.
+
+Schema:
+```
+// TBA
+```
+
+### `uiType = "Switch"`
+Defines a toggle switch.
+
+Schema:
+```
+// TBA
+```
+
+### `uiType = "Textarea"`
+Defines a textarea element.
+
+Schema:
+```
+// TBA
+```
