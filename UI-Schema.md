@@ -15,10 +15,10 @@ The array contains a list of objects with various properties using which element
 ]
 ```
 
-Each element requires 3 mandatory properties:
+Each element requires 4 mandatory properties:
+- `sort` (number) - defines the order in which elements are rendered in a form. In case of element groups, it defines the order in which the elements are rendered inside the group.
 - `uiType` (string) - defines the type of element.
 - `jsonKey` (string) - defines the name by which its data will be stored in the form.
-- `sort` (number) - defines the order in which elements are rendered in a form. In case of element groups, it defines the order in which the elements are rendered inside the group.
 - `level` (number) - defines the depth of nesting of the element.
 
 ```
