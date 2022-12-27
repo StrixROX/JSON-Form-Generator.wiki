@@ -12,7 +12,6 @@
 - [Installation and Building](https://github.com/StrixROX/Frontend-Assignment/wiki/Installation-and-Building)
 - [Usage](https://github.com/StrixROX/Frontend-Assignment/wiki/Usage)
 - [UI Schema](https://github.com/StrixROX/Frontend-Assignment/wiki/UI-Schema)
-  - Introduction
   - Form Elements
   - Element Groups
 
