@@ -10,8 +10,8 @@
 ![image](https://user-images.githubusercontent.com/40167899/209686833-042ffd9d-1676-45b0-8df8-1c571a7a0b53.png)
 
 ## Links
-- [Installation and Building]()
-- [Usage]()
+- [Installation and Building](https://github.com/StrixROX/Frontend-Assignment/wiki/Installation-and-Building)
+- [Usage](https://github.com/StrixROX/Frontend-Assignment/wiki/Usage)
 - UI Schema
   - Introduction
   - Form Elements
