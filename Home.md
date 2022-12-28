@@ -12,8 +12,9 @@
 - [Installation and Building](https://github.com/StrixROX/Frontend-Assignment/wiki/Installation-and-Building)
 - [Usage](https://github.com/StrixROX/Frontend-Assignment/wiki/Usage)
 - [UI Schema](https://github.com/StrixROX/Frontend-Assignment/wiki/UI-Schema)
-  - Form Elements
-  - Element Groups
+  - [Form Elements](https://github.com/StrixROX/Frontend-Assignment/wiki/Form-Elements)
+  - [Element Groups](https://github.com/StrixROX/Frontend-Assignment/wiki/Element-Groups)
+  - [Sample Schemas](https://github.com/StrixROX/Frontend-Assignment/wiki/Sample-Schema)
 
 ## Technologies Used
 <p align="center">
