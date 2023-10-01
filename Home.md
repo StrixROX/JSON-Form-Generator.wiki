@@ -14,7 +14,7 @@
 - [UI Schema](https://github.com/StrixROX/Frontend-Assignment/wiki/UI-Schema)
   - [Form Elements](https://github.com/StrixROX/Frontend-Assignment/wiki/Form-Elements)
   - [Element Groups](https://github.com/StrixROX/Frontend-Assignment/wiki/Element-Groups)
-  - [Examples](https://github.com/StrixROX/Frontend-Assignment/wiki/Sample-Schema)
+  - [Examples](https://github.com/StrixROX/Frontend-Assignment/wiki/Examples)
 
 ## Technologies Used
 <p align="center">
